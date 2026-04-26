@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>StudentConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="nav">
+  <h1>StudentConnect</h1>
+
+  <button onclick="showPage('home')">🏠 Dashboard</button>
+  <button onclick="showPage('assignment')">📘 Assignments</button>
+  <button onclick="showPage('test')">🧠 Quiz</button>
+  <button onclick="showPage('activity')">🎯 Activities</button>
+  <button onclick="showPage('leaderboard')">🏆 Leaderboard</button>
+</div>
+
+<!-- Dashboard -->
+<div id="home" class="page">
+  <div class="dashboard-card">
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="student-img">
+    <h2>Welcome 👋</h2>
+    <p class="highlight">Complete tasks and earn marks!</p>
+  </div>
+
+  <h2>📊 Your Activity</h2>
+  <div id="activityLog"></div>
+</div>
+
+<!-- Assignments -->
+<div id="assignment" class="page">
+  <h2>📘 Assignments</h2>
+  <div id="assignmentList"></div>
+</div>
+
+<!-- Quiz -->
+<div id="test" class="page">
+  <h2>🧠 Quiz</h2>
+  <div id="testList"></div>
+</div>
+
+<!-- Activities -->
+<div id="activity" class="page">
+  <h2>🎯 Activities</h2>
+  <div id="activityList"></div>
+</div>
+
+<!-- Leaderboard -->
+<div id="leaderboard" class="page">
+  <h2>🏆 Leaderboard</h2>
+  <div id="leaderboardData"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
